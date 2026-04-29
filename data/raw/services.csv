@@ -1,0 +1,5 @@
+service_id,service_name,region,site,manager
+S001,Exploitation TER,Ile-de-France,Paris Gare de Lyon,Claire Bernard
+S002,Maintenance Materiel,Auvergne-Rhone-Alpes,Lyon Part-Dieu,Karim Haddad
+S003,Relation Voyageurs,Hauts-de-France,Lille Flandres,Nadia Leroy
+S004,Surete Ferroviaire,Occitanie,Toulouse Matabiau,Julien Moreau

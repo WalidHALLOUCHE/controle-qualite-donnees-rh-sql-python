@@ -1,0 +1,8 @@
+astreinte_id,employee_id,start_datetime,end_datetime,astreinte_type,status
+AS001,E002,2025-01-05 18:00,2025-01-06 06:00,maintenance,validee
+AS002,E004,2025-01-12 19:00,2025-01-13 07:00,exploitation,validee
+AS003,E005,2025-01-18 20:00,2025-01-19 08:00,surete,validee
+AS004,E006,2025-02-02 18:00,2025-02-03 06:00,exploitation,validee
+AS005,E002,2025-02-02 18:00,2025-02-03 06:00,maintenance,validee
+AS006,E003,2025-02-20 22:00,2025-02-20 21:00,relation_client,validee
+AS007,E999,2025-03-02 18:00,2025-03-03 06:00,surete,validee

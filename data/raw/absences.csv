@@ -1,0 +1,9 @@
+absence_id,employee_id,start_date,end_date,absence_type,status
+A001,E001,2025-01-08,2025-01-10,maladie,validee
+A002,E002,2025-01-15,2025-01-15,formation,validee
+A003,E003,2025-02-01,2025-02-05,conges,validee
+A004,E004,2025-02-10,2025-02-09,maladie,validee
+A005,E999,2025-02-14,2025-02-16,conges,validee
+A006,E005,2025-03-01,2025-03-03,accident_travail,en_attente
+A007,E001,2025-03-15,2025-03-16,absence_inconnue,validee
+A008,E007,2025-04-01,,conges,en_attente

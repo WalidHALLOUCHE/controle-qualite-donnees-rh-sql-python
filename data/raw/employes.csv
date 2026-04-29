@@ -1,0 +1,10 @@
+employee_id,matricule,first_name,last_name,service_id,job_title,hire_date,contract_type,work_time_pct,status
+E001,MA1001,Amina,Benali,S001,Agent circulation,2019-03-18,CDI,100,active
+E002,MA1002,Lucas,Martin,S002,Technicien maintenance,2021-06-07,CDI,100,active
+E003,MA1003,Sofia,Rossi,S003,Conseillere voyageurs,2020-11-12,CDI,80,active
+E004,MA1004,Emma,Durand,S001,Planificatrice roulement,2018-02-01,CDI,100,active
+E005,MA1005,Noah,Smith,S004,Agent surete,2022-09-05,CDD,100,active
+E006,MA1006,Yanis,Petit,S999,Conducteur tram-train,2023-01-10,CDI,100,active
+E007,MA1007,Lea,Fournier,S002,Technicienne maintenance,2024-05-20,Alternance,60,active
+E008,MA1002,Hugo,Lambert,S003,Charge accueil,2022-04-14,CDI,110,active
+E009,MA1009,Ines,Robert,S004,Agent surete,2099-02-01,CDI,100,active
